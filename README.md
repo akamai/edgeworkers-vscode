@@ -43,9 +43,9 @@
 
 <img src="https://lh3.googleusercontent.com/pz59UgocDghNTNDJDlg4nj5yU4hxDzICSRAgAPMgBho3RKCcLBiVGzYlz2OtRknRbn0eOo3REpciT-R4lbEvCvsJgLpIjhXsegD49x3EvkOryeIAtKX9bnDiBDjgBriIdmY3JqBg=s0" width="300px">
 
-5.  Registering a new EdgeWorker can by done by clicking on the R / “Register EdgeWorker” icon in the EdgeWorkers pane toolbar
+5.  Registering a new EdgeWorker can be done by clicking on the R / “Register EdgeWorker” icon in the EdgeWorkers pane toolbar
     
-6.  A new version for an existing EdgeWorker can by added via the + button next to an EdgeWorker:
+6.  A new version for an existing EdgeWorker can be added via the + button next to an EdgeWorker:
     
 
 <img src="https://lh6.googleusercontent.com/T6jDue70L2wMYmO3mbGA-xJhyGyV0z2vhH-im3E7nh8-Zvtm9WQ8DzEvaZVoLZpWDdDyDGh3xd5ql8UXroOY4cgD5Bsf8H-YbBcNLI3ymfzGVRrsgSGwW665EzLhHSM9gPnlsukx=s0" width="300px">

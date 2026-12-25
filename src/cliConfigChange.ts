@@ -44,7 +44,7 @@ export const readToArrayListFromFile = function (configFilepath: string): string
 };
 export const fileCopy = function (srcFilePath: string, dstFilePath: string) {
     try {
-        //incase sometimes the config file has the red only we are changing the file permissions.
+        //in case the config file is sometimes read-only, we are changing the file permissions.
         fs.chmodSync(dstFilePath, 0o755);
         fs.copyFileSync(srcFilePath, dstFilePath);
     } catch (err: any) {
@@ -61,7 +61,7 @@ export const writeConfig = async function () {
             const arrayStringBeforeConfigAdd = readToArrayListFromFile(configPath);
             if (setAkamaiCLIConfig(configPath)) {
                 const arrayStringAfterConfigAdd = readToArrayListFromFile(configPath);
-                //we do this becasue if some time the old array has more or vceversa this will finally give us the diff properly
+                //we do this because if sometimes the old array has more or vice versa this will finally give us the diff properly
                 const diff = getDifference(arrayStringAfterConfigAdd, arrayStringBeforeConfigAdd);
                 console.log("diff is" + diff);
                 if (!(diff.length === 0 || (diff.length === 1 && diff[0] === 'last-upgrade-check=ignore'))) {

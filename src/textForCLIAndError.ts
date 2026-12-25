@@ -40,7 +40,7 @@ export enum ErrorMessageExt {
     edgeWorkerId_notFound = "Error: The edgeWorker ID is not linked to your account. Please try with another EdgeWorker ID",
     id_not_found = " :Id not Found",
     version_missing_bundleJSON = 'The version is not provided in Bundle.json file',
-    Fail_to_upload_EW_sandbox = '  Filed to upload ',
+    Fail_to_upload_EW_sandbox = '  Failed to upload ',
     akamai_sandbox_not_installed = '  Akamai sandbox is not installed.',
     upload_EW_fail_by_no_sandbox = "To upload EdgeWorker to sandbox finish the installation of akamai sandbox",
     upload_ew_tosandbox_fail = "  Upload EdgeWorker to sandbox failed due to : ",
