@@ -35,7 +35,7 @@ export const createEdgeWorkerBundle = async function (bundleFolder: string): Pro
             if (folderFSPath !== undefined && folderFSPath.length > 0) {
                 creatBundleFilePath = getFilePathFromInput(folderFSPath[0]);
             } else {
-                throw new Error("Error: No folder path to create bundle provied");
+                throw new Error("Error: No folder path to create bundle provided");
             }
             const bundlepath = path.resolve(creatBundleFilePath, `${tarFileName}.tgz`);
             const tarballExists = await checkFile(bundlepath);
